@@ -1,0 +1,60 @@
+KANDY SMART DELIVERY & PARCEL DISPATCH REPORT
+=============================================
+Operator: vidhu
+Total Registered Parcels: 5
+Dispatched Parcels: 0
+
+--- ALL PARCELS ---
+KD-101 | Nimal Perera | 1 - High | Peradeniya | 6.5 km | 450.00 LKR | PENDING
+KD-102 | Ayesha Fernando | 3 - Low | Digana | 18.5 km | 850.00 LKR | PENDING
+KD-103 | Tharindu Silva | 1 - High | Katugastota | 5.8 km | 400.00 LKR | PENDING
+KD-104 | Kavindi Jayasinghe | 2 - Medium | Ampitiya | 4.2 km | 350.00 LKR | PENDING
+KD-105 | Kasun Rajapaksha | 1 - High | Kandy City Hub | 0.0 km | 500.00 LKR | PENDING
+
+--- ACTIVITY & ALGORITHM LOG ---
+• Logged in as [vidhu]. Kandy network & sample parcels loaded.
+• Switched to screen: DISPATCH
+• Switched to screen: COMPLEXITY
+• Switched to screen: DISPATCH
+• Added parcel KD-105 to Kandy City Hub (Priority 1, Shortest 0.0 km).
+• Search [102] -> found 1 parcel(s).
+• Search filter cleared; showing active PENDING parcels.
+• DISPATCHED highest-priority parcel: KD-105 -> Kandy City Hub
+• DISPATCHED highest-priority parcel: KD-103 -> Katugastota
+• DISPATCHED highest-priority parcel: KD-101 -> Peradeniya
+• UNDO DISPATCH (Stack Pop): Restored parcel KD-101 back to PENDING queue.
+• UNDO DISPATCH (Stack Pop): Restored parcel KD-103 back to PENDING queue.
+• UNDO DISPATCH (Stack Pop): Restored parcel KD-105 back to PENDING queue.
+• Switched to screen: DISPATCH
+• DISPATCHED highest-priority parcel: KD-105 -> Kandy City Hub
+• UNDO DISPATCH (Stack Pop): Restored parcel KD-105 back to PENDING queue.
+• Viewing Dispatched History (0 parcel(s)).
+• DISPATCHED highest-priority parcel: KD-105 -> Kandy City Hub
+• Viewing Dispatched History (1 parcel(s)).
+• DISPATCHED highest-priority parcel: KD-103 -> Katugastota
+• UNDO DISPATCH (Stack Pop): Restored parcel KD-103 back to PENDING queue.
+• UNDO DISPATCH (Stack Pop): Restored parcel KD-105 back to PENDING queue.
+• Viewing Dispatched History (0 parcel(s)).
+• BENCHMARK [Priority, n=5] -> Merge Sort: 1.500 ms (1499900 ns) | Insertion Sort: 0.041 ms (41100 ns)
+• Sorted 5 active parcels by [Shortest Km] using [Merge Sort].
+• Sorted 5 active parcels by [Priority] using [Merge Sort].
+• Sorted 5 active parcels by [Fee (LKR)] using [Merge Sort].
+• BENCHMARK [Fee (LKR), n=5] -> Merge Sort: 0.081 ms (81300 ns) | Insertion Sort: 0.015 ms (14700 ns)
+• BENCHMARK [Priority, n=5] -> Merge Sort: 0.072 ms (72400 ns) | Insertion Sort: 0.018 ms (18100 ns)
+• Sorted 5 active parcels by [Priority] using [Merge Sort].
+• Sorted 5 active parcels by [Priority] using [Merge Sort].
+• Sorted 5 active parcels by [Priority] using [Merge Sort].
+• Sorted 5 active parcels by [Priority] using [Merge Sort].
+• Sorted 5 active parcels by [Priority] using [Merge Sort].
+• Sorted 5 active parcels by [Priority] using [Merge Sort].
+• UNDO ADD (Stack Pop): Removed parcel KD-105.
+• Added parcel KD-105 to Kandy City Hub (Priority 1, Shortest 0.0 km).
+• Switched to screen: ROUTE
+• Dijkstra shortest path (Kandy City Hub -> Digana): Kandy City Hub -> Mahiyangana Rd -> Digana (18.5 km)
+• Displayed Kandy Graph Summary (6 locations, 14 direct links).
+• Added Kandy location: Pilimathalawa
+• Added route: Peradeniya <-> Pilimathalawa (8.7 km)
+• Displayed Kandy Graph Summary (7 locations, 16 direct links).
+• Switched to screen: DISPATCH
+• Switched to screen: COMPLEXITY
+
